@@ -1,5 +1,5 @@
 # Data Science and Machine Learning Portfolio
-![https://github.com/Ayon-Ghosh/Ayon-Ghosh-Git-Hub-Summary-Wiki/blob/main/gthub_image_updated.jpg](image) 
+![Image](https://github.com/Ayon-Ghosh/Ayon-Ghosh-Git-Hub-Summary-Wiki/blob/main/gthub_image_updated.jpg)
 ## Introduction
 @ ayonherein@gmail.com ||  ayon.ghosh@gmail.com  || [Linkedin](https://www.linkedin.com/in/AyonGhosh11)
 
